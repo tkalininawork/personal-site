@@ -1,0 +1,37 @@
+/* Раздел «Читать» */
+.read-page main { padding-top: 0; }
+.read-intro { padding: 72px 0 56px; }
+.read-list { padding: 0 0 90px; border: 0; }
+.read-list .pubs p { max-width: 680px; margin: 10px 0 0; }
+.read-media { margin: 48px 0 0; }
+.read-article { max-width: 720px; margin: 0 auto; padding: 48px 0 90px; }
+.read-back { display: inline-block; margin-bottom: 32px; color: var(--pink-dark); font-size: 16px; font-weight: 700; }
+.read-article h1 { margin: 0 0 24px; font-size: clamp(32px, 4.6vw, 50px); line-height: 1.08; text-wrap: balance; }
+.read-date { margin: 0 0 22px; color: var(--muted); font-size: 15px; }
+.acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.act { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border: 1px solid var(--lime); border-radius: 999px; background: var(--lime); color: var(--ink); font: 700 15px var(--sans); text-decoration: none; cursor: pointer; }
+.act.copy { background: var(--ink); border-color: var(--ink); color: var(--white); }
+.act:hover { background: var(--pink-dark); border-color: var(--pink-dark); color: var(--white); }
+.act.done { background: var(--lime); border-color: var(--lime); color: var(--ink); }
+.act:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+.ctx { margin-top: 36px; padding: 22px 24px; border-radius: 18px; background: rgba(217, 231, 91, 0.35); font-size: 17px; line-height: 1.6; }
+.ctx h2 { margin: 0 0 10px; font-size: 22px; letter-spacing: -0.01em; }
+.ctx p { margin: 0 0 0.8em; }
+.ctx p:last-child { margin: 0; }
+.read-text { margin: 44px 0; font-size: 19px; line-height: 1.68; }
+.read-text p { margin: 0 0 1.15em; }
+.read-text h2 { margin: 1.7em 0 0.7em; font-size: clamp(27px, 3.4vw, 36px); line-height: 1.12; }
+.read-text h3 { margin: 1.6em 0 0.6em; font-size: 25px; line-height: 1.15; }
+.read-text hr { width: 72px; margin: 44px 0; border: 0; border-top: 3px solid var(--pink); }
+.read-text a, .ctx a { text-decoration-color: var(--pink); text-decoration-thickness: 2px; }
+.read-text a:hover, .ctx a:hover { color: var(--pink-dark); }
+.read-text .mk { padding: 0 0.1em; color: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.read-text p.big { margin: 1.5em 0; color: var(--pink-dark); font: 700 clamp(23px, 2.9vw, 30px)/1.32 var(--serif); text-wrap: pretty; }
+.read-text .big .mk { padding: 0; background: none; }
+.read-next { margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--line); }
+.read-next a { font: 700 24px/1.28 var(--serif); }
+@media (max-width: 640px) {
+  .read-intro { padding: 40px 0 36px; }
+  .read-article { padding-top: 32px; }
+  .read-text { font-size: 18px; }
+}
